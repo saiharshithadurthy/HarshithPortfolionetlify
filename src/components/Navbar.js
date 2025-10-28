@@ -94,7 +94,7 @@ function NavBar() {
 
             <Nav.Item className="fork-btn">
               <Button
-                href="https://github.com/saiharshithadurthy/Harshith_Portfolio"
+                href="https://github.com/saiharshithadurthy/HarshithPortfolio"
                 target="_blank"
                 className="fork-btn-inner"
               >
